@@ -7,4 +7,4 @@ Items and topics to be discussed for refactoring of the framework:
 4. Layout system Refactor
     * Templating system
     * Object Creation and Management
-    * Forms can be added to layouts when the form is constructed
+    * Forms can be added to layouts when the layout is constructed
