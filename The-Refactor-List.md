@@ -8,3 +8,4 @@ Items and topics to be discussed for refactoring of the framework:
     * Templating system
     * Object Creation and Management
     * Forms can be added to layouts when the layout is constructed
+5. Add Unit Tests
