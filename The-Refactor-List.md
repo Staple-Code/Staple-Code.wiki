@@ -1,6 +1,6 @@
 Items and topics to be discussed for refactoring of the framework:
 
-# RESTful architecture.
+1. RESTful architecture.
 #* Providers in STAPLE
 # Forms Restructuring.
 # PDO Implementation.
