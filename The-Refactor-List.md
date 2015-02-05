@@ -5,6 +5,6 @@ Items and topics to be discussed for refactoring of the framework:
 2. Forms Restructuring.
 3. PDO Implementation.
 4. Layout system Refactor
-* Templating system
-* Object Creation and Management
-* Forms can be added to layouts when the form is constructed
+** Templating system
+** Object Creation and Management
+** Forms can be added to layouts when the form is constructed
