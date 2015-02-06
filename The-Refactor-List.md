@@ -10,3 +10,4 @@ Items and topics to be discussed for refactoring of the framework:
     * Forms can be added to layouts when the layout is constructed
 5. Add Unit Tests
 6. Documentation Website
+7. Model Rework
