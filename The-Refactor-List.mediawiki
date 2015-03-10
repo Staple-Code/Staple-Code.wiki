@@ -1,4 +1,4 @@
-Items and topics to be discussed for refactoring of the framework:
+Items and topics to be discussed for refactoring of the framework (some of these are wild dreams):
 
 # RESTful architecture.
 #* Providers in STAPLE
@@ -12,3 +12,5 @@ Items and topics to be discussed for refactoring of the framework:
 # Add Unit Tests
 # Documentation Website
 # Model Rework
+# Develop an "It Works!" page for the initial load of a staple app.
+# Add OpenID Connect to Authentication System.
