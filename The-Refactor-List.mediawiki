@@ -11,6 +11,7 @@ Items and topics to be discussed for refactoring of the framework (some of these
 #* Object Creation and Management
 #* Forms can be added to layouts when the layout is constructed
 # Add Unit Tests
+# Logging System
 # Documentation Website
 # Model Rework
 # Develop an "It Works!" page for the initial load of a staple app.
