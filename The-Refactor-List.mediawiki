@@ -2,6 +2,7 @@ Items and topics to be discussed for refactoring of the framework (some of these
 
 # RESTful architecture.
 #* Providers in STAPLE
+#* Move error handlers into controllers and providers to allow custom error handling.
 # Forms Restructuring.
 #* Adapters for Form Structure/Styling.
 # PDO Implementation.
