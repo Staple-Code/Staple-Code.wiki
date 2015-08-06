@@ -28,24 +28,41 @@
 ## Foundation View Adapter Output
 
 ```
+
 <form name="testform" id="testform_form" action="/test/form" method="GET">
 <div id="testform_div">
 
-<div class="form-group">
-	<label class="control-label">First Name <small>(Required)</small></label>
-	<input type="text" id="fname" name="fname" value="" class="form_required form-control">
+<div class="row">
+<div class="small-12 columns">
+<label for="fname"><b>First Name</b> <small>(<i>Required</i>)</small></label>
 </div>
-<div class="form-group">
-	<label class="control-label">Last Name</label>
-	<input type="text" id="lname" name="lname" value="" class="form-control">
+<div class="small-12 columns">
+	<input type="text" id="fname" name="fname" value="" class="form_required">
 </div>
-<div class="form-group">
-	<label class="control-label">Your Biography</label>
-	<textarea rows="5" cols="40" id="bio" name="bio" class="form-control"></textarea>
 </div>
-<div class="form-group">
-	<label class="control-label">Year of Birth <small>(Required)</small></label>
-	<select name="birthyear" id="birthyear" class="form_required form-control">
+
+<div class="row">
+<div class="small-12 columns">
+<label for="lname">Last Name</label>
+</div>
+<div class="small-12 columns">
+	<input type="text" id="lname" name="lname" value="">
+</div>
+</div>
+<div class="row">
+<div class="small-12 columns">
+<label for="bio">Your Biography</label>
+</div>
+<div class="small-12 columns">
+	<textarea rows="5" cols="40" id="bio" name="bio"></textarea>
+</div>
+</div>
+<div class="row">
+<div class="small-12 columns">
+<label for="birthyear"><b>Year of Birth</b> <small>(<i>Required</i>)</small></label>
+</div>
+<div class="small-12 columns">
+	<select name="birthyear" id="birthyear" class="form_required">
 		<option value=""></option>
 		<option value="1994">1994</option>
 		<option value="1995">1995</option>
@@ -56,23 +73,30 @@
 		<option value="2000">2000</option>
 	</select>
 </div>
-<div class="form-group">
-	<label class="control-label">I need to add a spouse:</label>
+</div>
+<div  class="row">
+<div class="small-12 columns">
+<label for="spouse">I need to add a spouse:</label>
+</div>
+<div class="small-12 columns">
 	<div class="form_radio" id="spouse_0_div">
-		<input type="radio" name="spouse" id="spouse_0" value="0">
+		<input type="radio" name="spouse" id="spouse_0" value="0" class="row">
 		<label for="spouse_0">Yes</label>
 	</div>
 	<div class="form_radio" id="spouse_1_div">
-		<input type="radio" name="spouse" id="spouse_1" value="1" checked>
+		<input type="radio" name="spouse" id="spouse_1" value="1" checked class="row">
 		<label for="spouse_1">No</label>
 	</div>
 </div>
-<div class="form-group">	<input type="submit" id="send" name="send" value="Send Query" class="btn">
+</div>
+<div class="row"><div class="small-12 columns">	<input type="submit" id="send" name="send" value="Send Query" class="button">
+</div></div>
+<div class="row hide">
+<div class="small-12 columns">
+	<input type="hidden" id="ident" name="ident" value="c471f9e0b6f02e8218fcf1ea7988d226">
+</div>
 </div>
 
-<div class="form-group">	<input type="hidden" id="ident" name="ident" value="f210610c55ed4fd810fa47e227d79994da">
-
-</div>
 </div>
 </form>
 ```
