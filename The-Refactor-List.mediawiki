@@ -4,13 +4,13 @@ Items and topics to be discussed for refactoring of the framework (some of these
 #* Providers in STAPLE
 #* Move error handlers into controllers and providers to allow custom error handling.
 # Forms Restructuring.
-#* Adapters for Form Structure/Styling.
-# PDO Implementation.
+#* Adapters for Form Structure/Styling - DONE!
+# PDO Implementation - DONE!
 # Layout system Refactor
 #* Templating system
 #* Object Creation and Management
 #* Forms can be added to layouts when the layout is constructed
-# Add Unit Tests
+# Add Unit Tests - IN PROGRESS
 # Logging System
 # Documentation Website
 # Model Rework
