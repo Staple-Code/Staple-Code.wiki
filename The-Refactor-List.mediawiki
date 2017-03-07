@@ -13,6 +13,6 @@ Items and topics to be discussed for refactoring of the framework (some of these
 # Add Unit Tests - IN PROGRESS
 # Logging System
 # Documentation Website
-# Model Rework
+# Model Rework - IN PROGRESS
 # Develop an "It Works!" page for the initial load of a staple app.
 # Add OpenID Connect to Authentication System.
